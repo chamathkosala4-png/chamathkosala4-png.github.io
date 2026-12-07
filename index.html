@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chamath Kosala — Portfolio</title>
+  <meta name="description" content="Portfolio of Chamath Kosala" />
+  <link rel="icon" href="assets/profile.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <div id="loader"><div class="ring"></div><span>Loading</span></div>
+  <canvas id="bg"></canvas>
+  <div id="cursor-glow"></div>
+
+  <nav class="nav">
+    <a href="#home" class="logo">CK<span>.</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="glitch" data-text="Chamath Kosala">Chamath Kosala</h1>
+        <p class="role"><span id="typed"></span><span class="caret">|</span></p>
+        <p class="lead">I build thoughtful digital experiences — clean, fast and a little bit three‑dimensional.</p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View my work</a>
+          <a href="#contact" class="btn ghost">Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait-wrap reveal">
+        <div class="portrait tilt">
+          <img src="assets/profile.jpg" alt="Portrait of Chamath Kosala" />
+          <div class="shine"></div>
+        </div>
+        <div class="orbit o1"></div>
+        <div class="orbit o2"></div>
+      </div>
+      <a href="#about" class="scroll-hint"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="title reveal"><span>01.</span> About me</h2>
+      <div class="about-grid">
+        <div class="glass reveal">
+          <p>I'm Chamath, a professional who enjoys turning ideas into polished, working products.
+            I care about clear communication, solid engineering and design details that make people smile.</p>
+          <p>When I'm not working, I'm learning new tools, exploring creative tech and collaborating with great teams.</p>
+        </div>
+        <div class="stats">
+          <div class="stat glass reveal tilt"><b data-count="3">0</b><span>+ Years experience</span></div>
+          <div class="stat glass reveal tilt"><b data-count="20">0</b><span>+ Projects</span></div>
+          <div class="stat glass reveal tilt"><b data-count="10">0</b><span>+ Happy clients</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="title reveal"><span>02.</span> Skills</h2>
+      <div class="skills-grid">
+        <div class="sphere-wrap reveal"><div id="tag-sphere"></div></div>
+        <div class="bars">
+          <div class="bar reveal"><label>Web Development <i>90%</i></label><div><span style="--w:90%"></span></div></div>
+          <div class="bar reveal"><label>UI / UX Design <i>80%</i></label><div><span style="--w:80%"></span></div></div>
+          <div class="bar reveal"><label>Project Management <i>85%</i></label><div><span style="--w:85%"></span></div></div>
+          <div class="bar reveal"><label>Communication <i>95%</i></label><div><span style="--w:95%"></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="title reveal"><span>03.</span> Projects</h2>
+      <div class="cards">
+        <article class="card glass tilt reveal">
+          <div class="card-icon">◆</div>
+          <h3>Project One</h3>
+          <p>Short description of a project you're proud of — what it does and the impact it had.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a href="#" class="link">View project →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <div class="card-icon">▲</div>
+          <h3>Project Two</h3>
+          <p>Another highlight. Mention the problem, your role and the result.</p>
+          <ul class="tags"><li>React</li><li>Node.js</li></ul>
+          <a href="#" class="link">View project →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <div class="card-icon">●</div>
+          <h3>Project Three</h3>
+          <p>A third piece of work — design, development, or anything that shows your strengths.</p>
+          <ul class="tags"><li>Three.js</li><li>WebGL</li></ul>
+          <a href="#" class="link">View project →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2 class="title reveal"><span>04.</span> Let's work together</h2>
+      <p class="reveal">Have a project in mind or just want to say hi? My inbox is always open.</p>
+      <a class="btn primary big reveal" href="mailto:chamathkosala4@gmail.com">Say hello ✉</a>
+      <div class="socials reveal">
+        <a href="https://github.com/chamathkosala4-png" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Chamath Kosala · Built with Three.js</footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
